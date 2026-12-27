@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/kubeguard-x402",
+  "description": "Kubernetes YAML, RBAC & Pod Security firewall via x402 ($0.002), Streamable HTTP MCP & stdio CLI.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/kubeguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kubeguard.psyverse.fun/mcp"
+    }
+  ]
+}

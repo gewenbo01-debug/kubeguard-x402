@@ -1,0 +1,29 @@
+{
+  "name": "kubeguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic sub-5ms Kubernetes manifest, Helm YAML & RBAC security, Pod Security Standards & autoscaler-bill firewall via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "kubeguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "kubernetes-security",
+    "k8s-manifest-audit",
+    "rbac-security",
+    "pod-security-standards",
+    "claude-code-hook",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
