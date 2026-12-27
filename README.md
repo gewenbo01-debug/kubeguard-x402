@@ -1,5 +1,7 @@
 # KubeGuard x402 · Kubernetes Manifest, RBAC & Cloud-Bill Firewall
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-kubeguard-x402-079f1dde/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-kubeguard-x402-079f1dde)
+
 Deterministic sub-5ms scanner for Kubernetes YAML (`Deployment`, `StatefulSet`, `DaemonSet`, `CronJob`, `Pod`, `ClusterRole`, `ClusterRoleBinding`, `Ingress`), Helm rendered manifests, and AI-generated `kubectl apply` payloads over REST, Base USDC `x402`, Streamable HTTP MCP, and zero-network `stdio` CLI.
 
 ## Links
